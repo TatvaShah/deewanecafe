@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export function DeewaneRoom() {
   const a = site.about!;
   const facts = [
-    { k: "Opened", v: "October 2026, Malton" },
+    { k: "Opened", v: "October 2026, Mississauga" },
     { k: "The look", v: "90s Bollywood posters and a filmy playlist" },
     { k: "The kitchen", v: "Delhi street food, curries, chai and shakes" },
     { k: "Service", v: "Dine in, with pickup and delivery on Uber Eats" },

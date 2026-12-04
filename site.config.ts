@@ -1,6 +1,6 @@
 import type { SiteConfig } from "@/lib/types";
 
-// Deewane Cafe and Restaurant, Malton, Mississauga. Premium showcase build (custom sections in components/deewane).
+// Deewane Cafe and Restaurant in Mississauga. Premium showcase build (custom sections in components/deewane).
 // Facts only, from: Uber Eats store page (menu, hours, address, phone), Instagram @deewanecafe (bio, captions, photos),
 // Zabihah and MATO listings (90s Bollywood theme), and public Google reviews (via CanadaResto and Zabihah).
 // Prices are left off on purpose: the only published prices are Uber Eats delivery prices, which can differ in the cafe.
@@ -10,7 +10,7 @@ const UBER = "https://www.ubereats.com/ca/store/deewane-cafe-and-restaurant-7071
 export const site: SiteConfig = {
   name: "Deewane Cafe and Restaurant",
   shortName: "Deewane",
-  tagline: "A 90s Bollywood cafe in Malton, Mississauga. Delhi street food, chai, coffee and shakes, every day.",
+  tagline: "A 90s Bollywood cafe in Mississauga. Delhi street food, chai, coffee and shakes, every day.",
   category: "90s Bollywood cafe",
   schemaType: "Restaurant",
   area: "Mississauga",
@@ -39,7 +39,7 @@ export const site: SiteConfig = {
 
   hero: {
     variant: "editorial",
-    eyebrow: "Malton, Mississauga",
+    eyebrow: "Mississauga",
     headline: "Bringing the 90s Bollywood magic back",
     subhead:
       "Delhi street food, chai, coffee and shakes in a room full of filmy nostalgia. Chaat, momos, kathi rolls and curries, open every day from 11 a.m. to 11 p.m.",
@@ -54,7 +54,7 @@ export const site: SiteConfig = {
     title: "A little deewangi on Airport Road",
     statement: "Ek cup chai. Ek plate momos. Aur thodi si deewangi.",
     body: [
-      "Deewane opened in Malton in October 2026 as a full on filmy scene: a cafe and restaurant dressed in 90s Bollywood posters, with a playlist to match.",
+      "Deewane opened in Mississauga in October 2026 as a full on filmy scene: a cafe and restaurant dressed in 90s Bollywood posters, with a playlist to match.",
       "The kitchen cooks the food of Delhi's streets and dhabas. Chaat heaped with chutneys and pomegranate, momos five ways, kathi rolls in flaky paratha, slow cooked dal makhani, and chai brewed strong.",
     ],
     image: { src: "/images/the-room.jpg", alt: "A guest enjoying chowmein and momos at a wooden table inside Deewane, with warm pendant lights and art on the walls" },
@@ -254,7 +254,7 @@ export const site: SiteConfig = {
 
   contact: {
     title: "Find Deewane",
-    area: "Malton, Mississauga",
+    area: "Mississauga",
     address: "7071 Airport Road, Mississauga, ON L4T 4J3",
     hours: [{ days: "Every day", time: "11 a.m. to 11 p.m." }],
     phone: "(905) 673-8100",
@@ -262,10 +262,10 @@ export const site: SiteConfig = {
   },
 
   seo: {
-    title: "Deewane Cafe and Restaurant | 90s Bollywood cafe in Malton, Mississauga",
+    title: "Deewane Cafe and Restaurant | 90s Bollywood cafe in Mississauga",
     description:
-      "Delhi street food, chai, cold coffee and shakes in a 90s Bollywood themed cafe on Airport Road in Malton, Mississauga. Chaat, momos, kathi rolls and curries, open every day 11 a.m. to 11 p.m.",
-    keywords: ["Deewane", "Deewane Cafe", "Malton restaurant", "Mississauga Indian street food", "chaat Mississauga", "momos Mississauga", "Bollywood cafe", "kathi rolls", "chai Malton"],
+      "Delhi street food, chai, cold coffee and shakes in a 90s Bollywood themed cafe on Airport Road in Mississauga. Chaat, momos, kathi rolls and curries, open every day 11 a.m. to 11 p.m.",
+    keywords: ["Deewane", "Deewane Cafe", "Mississauga restaurant", "Mississauga Indian street food", "chaat Mississauga", "momos Mississauga", "Bollywood cafe", "kathi rolls", "chai Mississauga"],
     ogPhoto: "/images/og-photo.jpg",
   },
 };
