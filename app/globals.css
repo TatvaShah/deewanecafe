@@ -681,12 +681,46 @@ html[data-scrolled] .site-header {
   background: color-mix(in srgb, #1f0910 88%, transparent);
 }
 
+/* Phone and tablet section menu. Sits in the sticky header, so it stays put while the page is dimmed. */
+.site-header[data-menu-open],
+html[data-scrolled] .site-header[data-menu-open] {
+  z-index: 50;
+  background: #1f0910;
+  border-color: transparent;
+}
+html[data-hide-header] .site-header[data-menu-open] {
+  transform: none;
+}
+.dw-header-scrim {
+  background: color-mix(in srgb, #14060a 74%, transparent);
+  animation: dw-scrim-in 0.32s var(--ease-out);
+}
+.dw-header-menu {
+  background:
+    radial-gradient(90% 80% at 100% -20%, rgba(217, 169, 78, 0.16), transparent 52%),
+    #1f0910;
+  box-shadow: 0 28px 48px -28px rgba(0, 0, 0, 0.75);
+  animation: dw-menu-in 0.34s var(--ease-out);
+}
+@keyframes dw-scrim-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes dw-menu-in {
+  from {
+    transform: translateY(-8px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .dw-rays,
   .dw-spin,
   .dw-bulbs::before,
   .dw-bulbs::after,
-  .dw-panel:not([hidden]) {
+  .dw-panel:not([hidden]),
+  .dw-header-menu,
+  .dw-header-scrim {
     animation: none !important;
   }
   .dw-poster:hover,
@@ -704,7 +738,9 @@ html[data-scrolled] .site-header {
 html[data-reduce-motion] .dw-rays,
 html[data-reduce-motion] .dw-spin,
 html[data-reduce-motion] .dw-bulbs::before,
-html[data-reduce-motion] .dw-bulbs::after {
+html[data-reduce-motion] .dw-bulbs::after,
+html[data-reduce-motion] .dw-header-menu,
+html[data-reduce-motion] .dw-header-scrim {
   animation: none !important;
 }
 @media (prefers-reduced-motion: reduce) {
