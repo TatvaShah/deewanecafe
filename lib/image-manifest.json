@@ -1,0 +1,724 @@
+{
+ "/images/chai-boil.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/chai-boil.6c699c3daa",
+  "stamp": "6c699c3daa"
+ },
+ "/images/chai-counter.jpg": {
+  "w": 720,
+  "h": 960,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   720
+  ],
+  "base": "/images/_opt/chai-counter.cbe256c7d9",
+  "stamp": "cbe256c7d9"
+ },
+ "/images/chai-cup.jpg": {
+  "w": 1080,
+  "h": 986,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/chai-cup.12432bf2a7",
+  "stamp": "12432bf2a7"
+ },
+ "/images/chilli-glaze-bowl.jpg": {
+  "w": 1600,
+  "h": 2133,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1600
+  ],
+  "base": "/images/_opt/chilli-glaze-bowl.945b299677",
+  "stamp": "945b299677"
+ },
+ "/images/crispy-fish.jpg": {
+  "w": 1080,
+  "h": 1080,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/crispy-fish.03759ad90a",
+  "stamp": "03759ad90a"
+ },
+ "/images/emblem.jpg": {
+  "w": 1160,
+  "h": 1100,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1160
+  ],
+  "base": "/images/_opt/emblem.501b9e843d",
+  "stamp": "501b9e843d"
+ },
+ "/images/kathi-roll.jpg": {
+  "w": 714,
+  "h": 1262,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   714
+  ],
+  "base": "/images/_opt/kathi-roll.343420f27a",
+  "stamp": "343420f27a"
+ },
+ "/images/logo.jpg": {
+  "w": 512,
+  "h": 512,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   512
+  ],
+  "base": "/images/_opt/logo.09ce551fe6",
+  "stamp": "09ce551fe6"
+ },
+ "/images/m-aloo-tikki-chaat.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-aloo-tikki-chaat.73b334d0d7",
+  "stamp": "73b334d0d7"
+ },
+ "/images/m-amritsari-peda-lassi.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-amritsari-peda-lassi.6f287969d7",
+  "stamp": "6f287969d7"
+ },
+ "/images/m-angara-paneer-tikka.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-angara-paneer-tikka.f8872426c6",
+  "stamp": "f8872426c6"
+ },
+ "/images/m-bhalla-papdi-chaat.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-bhalla-papdi-chaat.36dbb9a6d1",
+  "stamp": "36dbb9a6d1"
+ },
+ "/images/m-bhel-puri.jpg": {
+  "w": 550,
+  "h": 690,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-bhel-puri.add654455b",
+  "stamp": "add654455b"
+ },
+ "/images/m-blue-lemonade.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-blue-lemonade.b6a1143609",
+  "stamp": "b6a1143609"
+ },
+ "/images/m-chammak-challo-rasmalai-latte.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-chammak-challo-rasmalai-latte.721ea0714e",
+  "stamp": "721ea0714e"
+ },
+ "/images/m-chicken-momos.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-chicken-momos.d20ef2c074",
+  "stamp": "d20ef2c074"
+ },
+ "/images/m-chilli-chicken-roll.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-chilli-chicken-roll.4d9bb112d2",
+  "stamp": "4d9bb112d2"
+ },
+ "/images/m-creamy-red-sauce-pasta.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-creamy-red-sauce-pasta.808e76bde6",
+  "stamp": "808e76bde6"
+ },
+ "/images/m-crispy-fish.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-crispy-fish.7a47e40434",
+  "stamp": "7a47e40434"
+ },
+ "/images/m-dahi-puri.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-dahi-puri.fa55a85ba3",
+  "stamp": "fa55a85ba3"
+ },
+ "/images/m-desi-style-chowmein.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-desi-style-chowmein.3d0b1e1692",
+  "stamp": "3d0b1e1692"
+ },
+ "/images/m-disco-samosa-chaat.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-disco-samosa-chaat.8cacaaef3a",
+  "stamp": "8cacaaef3a"
+ },
+ "/images/m-gud-aali-trucker-chai.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-gud-aali-trucker-chai.c931c54489",
+  "stamp": "c931c54489"
+ },
+ "/images/m-gulabo-lassi.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-gulabo-lassi.e26f332a40",
+  "stamp": "e26f332a40"
+ },
+ "/images/m-kadai-paneer-combo.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-kadai-paneer-combo.30501c236e",
+  "stamp": "30501c236e"
+ },
+ "/images/m-lotus-biscoff-shake.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-lotus-biscoff-shake.7336313e03",
+  "stamp": "7336313e03"
+ },
+ "/images/m-malai-murgh-chicken-roll.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-malai-murgh-chicken-roll.e74e4584f1",
+  "stamp": "e74e4584f1"
+ },
+ "/images/m-mango-ka-chaska.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-mango-ka-chaska.8a92b1a493",
+  "stamp": "8a92b1a493"
+ },
+ "/images/m-mango-lassi.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-mango-lassi.132b15b44a",
+  "stamp": "132b15b44a"
+ },
+ "/images/m-mango-shake.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-mango-shake.0b351fc7a2",
+  "stamp": "0b351fc7a2"
+ },
+ "/images/m-mix-sauce-pasta.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-mix-sauce-pasta.25557bd1f3",
+  "stamp": "25557bd1f3"
+ },
+ "/images/m-namkeen-lassi.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-namkeen-lassi.689e4b99a9",
+  "stamp": "689e4b99a9"
+ },
+ "/images/m-paneer-roll.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-paneer-roll.518d6abdc7",
+  "stamp": "518d6abdc7"
+ },
+ "/images/m-paneer-tikka-masala-combo.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-paneer-tikka-masala-combo.bb6d91623b",
+  "stamp": "bb6d91623b"
+ },
+ "/images/m-papdi-chaat.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-papdi-chaat.fc7263f9d9",
+  "stamp": "fc7263f9d9"
+ },
+ "/images/m-purani-dilli-seekh-kebab.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-purani-dilli-seekh-kebab.b0d2ee91a8",
+  "stamp": "b0d2ee91a8"
+ },
+ "/images/m-rose-milk-latte.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-rose-milk-latte.d5fb6968d5",
+  "stamp": "d5fb6968d5"
+ },
+ "/images/m-tres-leches-latte.jpg": {
+  "w": 550,
+  "h": 687,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   550
+  ],
+  "base": "/images/_opt/m-tres-leches-latte.44ce71f4ef",
+  "stamp": "44ce71f4ef"
+ },
+ "/images/og-photo.jpg": {
+  "w": 480,
+  "h": 630,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/og-photo.3fcc192dff",
+  "stamp": "3fcc192dff"
+ },
+ "/images/paneer-tikka-bowl.jpg": {
+  "w": 1600,
+  "h": 2133,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1600
+  ],
+  "base": "/images/_opt/paneer-tikka-bowl.3ebc867301",
+  "stamp": "3ebc867301"
+ },
+ "/images/pav-bhaji.jpg": {
+  "w": 810,
+  "h": 1008,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   810
+  ],
+  "base": "/images/_opt/pav-bhaji.c5026049f0",
+  "stamp": "c5026049f0"
+ },
+ "/images/poster-cassette.jpg": {
+  "w": 1000,
+  "h": 1250,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1000
+  ],
+  "base": "/images/_opt/poster-cassette.44bdc3cc22",
+  "stamp": "44bdc3cc22"
+ },
+ "/images/poster-drive.jpg": {
+  "w": 1000,
+  "h": 1333,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1000
+  ],
+  "base": "/images/_opt/poster-drive.5337148885",
+  "stamp": "5337148885"
+ },
+ "/images/poster-matchbox.jpg": {
+  "w": 1000,
+  "h": 1333,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1000
+  ],
+  "base": "/images/_opt/poster-matchbox.76f08d6dfb",
+  "stamp": "76f08d6dfb"
+ },
+ "/images/poster-storefront.jpg": {
+  "w": 1000,
+  "h": 1235,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1000
+  ],
+  "base": "/images/_opt/poster-storefront.c4759bb47b",
+  "stamp": "c4759bb47b"
+ },
+ "/images/poster-train.jpg": {
+  "w": 1000,
+  "h": 1333,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1000
+  ],
+  "base": "/images/_opt/poster-train.9d710cab31",
+  "stamp": "9d710cab31"
+ },
+ "/images/poster-tv.jpg": {
+  "w": 1000,
+  "h": 1324,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1000
+  ],
+  "base": "/images/_opt/poster-tv.4454b79105",
+  "stamp": "4454b79105"
+ },
+ "/images/seekh-kebab.jpg": {
+  "w": 1080,
+  "h": 1350,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/seekh-kebab.3635d819f5",
+  "stamp": "3635d819f5"
+ },
+ "/images/shakes.jpg": {
+  "w": 1600,
+  "h": 2133,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1600
+  ],
+  "base": "/images/_opt/shakes.b4366ef29f",
+  "stamp": "b4366ef29f"
+ },
+ "/images/the-room.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/the-room.2b3312ac81",
+  "stamp": "2b3312ac81"
+ },
+ "/images/veg-pakoda.jpg": {
+  "w": 1080,
+  "h": 1080,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/veg-pakoda.09d108f72e",
+  "stamp": "09d108f72e"
+ }
+}
