@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type MouseEvent } from "react";
+import { CLOSE_MENU_EVENT } from "@/components/logo-link";
 import { navLinks } from "@/components/nav-links";
 
 function visibleFocusables(root: ParentNode) {
@@ -18,6 +19,12 @@ export function HeaderMenu() {
     header.toggleAttribute("data-menu-open", open);
     return () => header.removeAttribute("data-menu-open");
   }, [open]);
+
+  useEffect(() => {
+    const close = () => setOpen(false);
+    window.addEventListener(CLOSE_MENU_EVENT, close);
+    return () => window.removeEventListener(CLOSE_MENU_EVENT, close);
+  }, []);
 
   useEffect(() => {
     const mq = window.matchMedia("(min-width: 64rem)");

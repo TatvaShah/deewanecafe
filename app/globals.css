@@ -207,6 +207,25 @@ h2 {
   animation: rise 1s var(--ease-out) both;
   animation-delay: calc(var(--i, 0) * 90ms + 80ms);
 }
+/* Bodoni's g and y, and the italic gold word, paint past a 0.98 line box.
+   The mask stays closed while the word rises, then opens so the settled ink is whole.
+   Padding sits on the word itself so background-clip still fills the gold descenders. */
+.dw-title-mask {
+  padding-bottom: 0.04em;
+  animation: dw-title-unclip 0s linear calc(var(--i, 0) * 90ms + 1080ms) forwards;
+}
+.dw-title-mask > span {
+  padding-bottom: 0.18em;
+}
+.dw-title-mask > span.italic {
+  padding-left: 0.12em;
+  padding-right: 0.08em;
+}
+@keyframes dw-title-unclip {
+  to {
+    overflow: visible;
+  }
+}
 .enter {
   animation: fade-up 0.9s var(--ease-out) both;
   animation-delay: calc(var(--i, 0) * 90ms + 250ms);
@@ -344,6 +363,10 @@ nav a.uline {
   .unveil img {
     animation: none !important;
   }
+  .dw-title-mask {
+    animation: none;
+    overflow: visible;
+  }
   .btn:hover,
   .lift:hover,
   .zoom:hover img,
@@ -379,6 +402,10 @@ html[data-reduce-motion] .enter,
 html[data-reduce-motion] .unveil,
 html[data-reduce-motion] .unveil img {
   animation: none !important;
+}
+html[data-reduce-motion] .dw-title-mask {
+  animation: none;
+  overflow: visible;
 }
 
 /* Optional brand motif (theme.pattern = "checker"): thin checkerboard bands, decorative only */

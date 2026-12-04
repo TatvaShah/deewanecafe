@@ -20,7 +20,7 @@ export function DeewaneHero() {
           </p>
           <h1 aria-label={h.headline} className="mt-6 text-[clamp(2.75rem,6.1vw,5.9rem)] leading-[0.98] tracking-[-0.02em]">
             {words.map((w, i) => (
-              <span key={i} aria-hidden="true" className="line-mask align-top" style={{ display: "inline-block" }}>
+              <span key={i} aria-hidden="true" className="line-mask dw-title-mask align-top" style={{ display: "inline-block", ["--i" as string]: i }}>
                 <span style={{ ["--i" as string]: i }} className={w === "Bollywood" ? "dw-gold-text italic" : w === "magic" ? "italic" : undefined}>
                   {w}&nbsp;
                 </span>
@@ -45,7 +45,7 @@ export function DeewaneHero() {
             </div>
             <div>
               <dt className="text-[0.68rem] uppercase tracking-[0.26em] text-muted">The venue</dt>
-              <dd className="mt-1.5 text-ink">7071 Airport Road, Malton</dd>
+              <dd className="mt-1.5 text-ink">7071 Airport Road, Mississauga</dd>
             </div>
           </dl>
         </div>
@@ -81,8 +81,8 @@ export function DeewaneHero() {
               </defs>
               <circle cx="100" cy="100" r="98" fill="#d9a94e" />
               <circle cx="100" cy="100" r="88" fill="none" stroke="#2a0d16" strokeWidth="1" strokeDasharray="2 5" />
-              <text fill="#2a0d16" fontSize="14.5" letterSpacing="3.1" style={{ fontFamily: "var(--f-body)", fontWeight: 600, textTransform: "uppercase" }}>
-                <textPath href="#dw-circle">Picture toh abhi baaki hai · Malton ·</textPath>
+              <text fill="#2a0d16" fontSize="14.5" letterSpacing="2.4" style={{ fontFamily: "var(--f-body)", fontWeight: 600, textTransform: "uppercase" }}>
+                <textPath href="#dw-circle">Picture toh abhi baaki hai · Mississauga ·</textPath>
               </text>
             </svg>
             <span className="absolute inset-0 grid place-items-center text-[2.1rem] text-[#2a0d16] sm:text-[2.6rem]" style={{ fontFamily: "var(--f-display)" }}>

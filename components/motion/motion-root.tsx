@@ -57,6 +57,7 @@ export function MotionRoot({ settings }: { settings: Settings }) {
         });
         l.on("scroll", ScrollTrigger.update);
         lenis = l;
+        window.__deewaneLenis = l;
         root.classList.add("lenis");
         tick = (t: number) => l.raf(t * 1000);
         gsap.ticker.add(tick);
@@ -196,6 +197,7 @@ export function MotionRoot({ settings }: { settings: Settings }) {
         mm.revert();
         if (tick) gsap.ticker.remove(tick);
         lenis?.destroy();
+        if (window.__deewaneLenis === lenis) delete window.__deewaneLenis;
         root.classList.remove("lenis");
       };
     };
